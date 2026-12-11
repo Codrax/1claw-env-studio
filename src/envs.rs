@@ -1,5 +1,7 @@
 // The pure part: .env parsing/writing, diffs between environments, turning a
 // diff into API calls, and the matrix the GUI draws. No network in here.
+// (the matrix bits are only used by the gui build)
+#![cfg_attr(not(feature = "gui"), allow(dead_code))]
 
 use std::collections::{BTreeMap, BTreeSet};
 
